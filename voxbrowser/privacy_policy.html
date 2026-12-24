@@ -22,7 +22,7 @@
   <main>
     <nav aria-label="Site"><a href="../">appm4ker</a> / <a href="./">Vox Browser</a></nav>
     <h1>Vox Browser Privacy Policy</h1>
-    <p>Last updated: November 12, 2026</p>
+    <p>Last updated: December 24, 2026</p>
     <p>This Privacy Policy explains how Vox Browser ("we," "us," or "our") handles information when you use the Vox Browser app on Android or iOS. You can contact us at <a href="mailto:appm4ker@gmail.com">appm4ker@gmail.com</a>.</p>
 
     <h2>Information you provide</h2>
@@ -31,8 +31,27 @@
 
     <h2>Browsing and reading</h2>
     <p>Vox Browser stores information such as browsing history, bookmarks, reading settings, and chapter navigation rules on your device. The app uses webpage content to display it and read it aloud. Text-to-speech is provided by the speech engine available on your device; the engine's provider may process text according to its own privacy practices and your device settings.</p>
+    <p>For tabs where reading has started, the app keeps a reading checkpoint on your device, including the page URL and title, current sentence, neighboring sentence context, and reading position. Normal-tab checkpoints are saved with the tab session so reading can resume after restarting. Incognito checkpoints stay in memory and are not included in saved tab sessions. Closing a tab removes its saved checkpoint; Undo can restore it during the undo window. The app does not upload these checkpoints to us.</p>
     <p>When you visit a website, search the web, or follow a chapter link, your device connects to the relevant website or search provider. These providers may receive information such as your IP address, requested URLs, search terms, device and browser information, and cookies, and may collect information you submit to them. Some reading features may request pages in the background, including using applicable website cookies. Websites and search providers have their own privacy policies and are not controlled by us.</p>
     <p>Incognito tabs are not added to the app's browsing history. Incognito does not make you anonymous or prevent websites, your internet provider, or other services from receiving information. Cookies and other data may still be available to websites, and bookmarks you save may remain on your device.</p>
+
+    <h2>Offline library, downloads and imported documents</h2>
+    <p>You can explicitly save a loaded chapter or select a document using the system file picker. The app processes supported documents locally and stores extracted readable text, titles, source URLs when applicable, download-job progress and sentence checkpoints in its private local database. It does not upload these documents to us or an extraction/OCR service. Original files, images, scripts, macros and attachments are not stored as part of the library. Temporary picker copies are cleared after import where the platform supports it.</p>
+    <p>Additional-chapter downloads contact the source website and its robots.txt file using the VoxBrowser user agent, exposing your IP address and requested URLs to that site. Download jobs do not copy browser cookies, credentials or authentication tokens. Jobs pause outside the foreground and after interruption until you resume them. These jobs are separate from existing browser/background-reading requests described above.</p>
+    <p>Already saved text can be read without a paid pass or an internet connection when using an installed offline speech voice. A network speech engine may send text to its provider. Ads, purchase and analytics SDKs may still connect independently. Explicit saves from incognito create library items outside incognito after confirmation. Website items saved into folders follow the temporary retention rule below.</p>
+    <p>Delete an item in Offline library to remove its extracted text, checkpoints and download job. Original files, source websites, browser history/bookmarks and older operating-system backups are separate and are not erased by this action. Local library data may be included in device backups according to operating-system settings.</p>
+
+    <p>Offline folders also store their names and source and reading settings locally. Saving website pages into a folder uses the tab you select, including its existing browser session, applicable cookies and normal page scripts. Its site-permission checks contact the source site's robots.txt without copying browser credentials. Saved text is local; the websites still receive ordinary browsing requests. Explicit saves from incognito create temporary website library items after confirmation. The display stays awake and the app's reading lock is suspended only while saving; loss of foreground focus interrupts it. Moving or removing folders preserves saved items subject to the temporary website-page retention described below.</p>
+
+    <h2>Google Drive Backup (optional)</h2>
+    <p>If you sign in with Google to back up your library, Vox Browser requests only the private app-data scope (<a href="https://www.googleapis.com/auth/drive.appdata">https://www.googleapis.com/auth/drive.appdata</a>) to store and restore backup archives in your own hidden Google Drive appDataFolder. Vox Browser does not access other Drive files. Backups stay under your Google account and can be deleted in the app's Storage cleanup screen or by revoking access in Google Account settings.</p>
+
+    <h2>AI Story Performance</h2>
+    <p>Completed AI performances are stored locally in Library, including the chapter text, passage-to-character assignments, voice settings and reading position. They remain until you delete the saved item. Voice edits update the local copy. Unfinished analysis can keep successful section results locally for retry; revoking the agreement removes this unfinished analysis. Revocation disables AI Performance but does not delete Library copies; you can remove them from Library. Saving a performance does not upload an additional copy or generate cloud audio in advance.</p>
+    <p>Story Performance is optional and requires separate permission before the first use. If you enable it, the extracted text for the current chapter, and a following chapter if you select next-chapter preparation, is sent through our Google Cloud backend to OpenAI GPT-6 Luna to identify dialogue speakers and assign stock synthetic voices. Vox does not use the feature to rewrite the source, clone a real voice, or generate music. You must have permission to use the text and the app does not bypass login, paywalls, DRM, or website restrictions.</p>
+    <p>Vox can cache the resulting speaker cast, voice assignments, and generated audio on your device. Cached results can be deleted from the Story Performance sheet or by removing the app. The Google Cloud backend records an anonymous user identifier, request count, and technical error/usage metadata but does not intentionally log or retain the chapter text. OpenAI processes analysis text under its applicable API terms; requests use store:false. The backend retains request identifiers, usage/charge metadata and direction results to avoid duplicate charges, with daily cleanup after their 30-day expiry. Financial receipt identifiers are retained for purchase deduplication. Google Cloud Text-to-Speech also processes text while generating each selected stock voice passage.</p>
+    <p>Optional ambience includes small WAV loops generated entirely on your device from code in the app. On-device rain, wind, room tone, and fire loops require no third-party recordings and are not uploaded. Vox Browser can also generate sound effects and ambience through ElevenLabs using only allowlisted, generic descriptive cue words, never chapter text. Cloud-generated audio is cached in private Google Cloud Storage and on your device. You can mute ambience and sound effects, adjust their volume, or delete all generated Story Performance audio from the feature sheet.</p>
+    <p>In-app AI-output reports contain an anonymous user identifier, report category, optional comment, source URL, passage index, and report time. They do not include the chapter text. Reports are intended for deletion after seven days. The first-open AI Performance agreement covers data sharing and permission to use chapters. Its version, acceptance time and any revocation time are recorded on your device. Use the Disclaimers shortcut to review or revoke it. Revocation clears the active plan, stops performance playback and prevents new analysis requests until you explicitly agree again. A provider request already in progress may finish, but its result is discarded after revocation.</p>
 
     <h2>Purchases</h2>
     <p>Optional passes and subscriptions are processed by the store through which you obtained the app: Apple App Store, Google Play, or Amazon Appstore, as applicable. The store handles payment details under its own privacy policy; we do not receive your full payment card details.</p>
@@ -44,6 +63,8 @@
     <p>For more information about these services, see:</p>
     <ul>
       <li><a href="https://policies.google.com/technologies/partner-sites">Google</a></li>
+      <li><a href="https://openai.com/policies/privacy-policy/">OpenAI</a></li>
+      <li><a href="https://elevenlabs.io/privacy-policy">ElevenLabs</a></li>
       <li><a href="https://www.revenuecat.com/privacy/">RevenueCat</a></li>
       <li><a href="https://www.apple.com/legal/privacy/">Apple</a></li>
     </ul>
@@ -53,7 +74,8 @@
     <p>To request access to, correction of, or deletion of information you have sent us, including feedback, contact <a href="mailto:appm4ker@gmail.com">appm4ker@gmail.com</a>. Depending on where you live, you may have additional privacy rights. We may need information to verify or locate your request, and some information may need to be retained for legal, security, or operational reasons. For data held by an app store, website, or other provider, you may also need to contact that provider directly. Uninstalling the app does not cancel a subscription; manage subscriptions through the relevant app store.</p>
 
     <h2>Retention and security</h2>
-    <p>We retain information for as long as needed for the purposes described above, including support, purchase administration, and legal obligations. Local data remains on your device until removed through the app or device settings, subject to backups. Our service providers retain information according to their own practices.</p>
+    <p>Website reading copies saved in offline folders are temporary. The saved item, its pages and reading checkpoints are removed after its final page finishes reading, or 24 hours after first opening it for reading, whichever comes first. Reopening does not extend this deadline. You may also choose Finish reading and delete. Cleanup runs while the app is running and on startup or return to the foreground; a closed app removes expired copies when it next runs. Imported documents remain until you delete them. Moving a temporary item does not remove its expiry. Device backups may retain copies independently of app deletion.</p>
+    <p>We retain information for as long as needed for the purposes described above, including support, purchase administration, and legal obligations. Local data remains on your device until removed through the app or device settings, subject to the temporary website-page rule above and to backups. Our service providers retain information according to their own practices.</p>
     <p>We use reasonable measures to protect information, but no method of transmission or storage is completely secure.</p>
 
     <h2>Children and unrestricted web access</h2>
@@ -64,5 +86,6 @@
     <p>For privacy questions or requests, email <a href="mailto:appm4ker@gmail.com">appm4ker@gmail.com</a>.</p>
     <p><a href="terms.html">Terms of Service</a></p>
   </main>
+
 </body>
 </html>
