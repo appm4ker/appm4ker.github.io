@@ -6,6 +6,8 @@ Static GitHub Pages website. No build step or dependencies are required.
 
 - `/`: appm4ker developer landing page.
 - `/voxbrowser/`: Vox Browser app presentation and store links.
+- `/voxbrowser/get/`: lightweight web-to-app landing page for Reddit Ads with above-the-fold store buttons and Reddit Pixel conversion tracking.
+- `/voxbrowser/store-tracking.js`: shared GA4 and Reddit Pixel store-click tracking plus mobile platform button highlighting.
 - `/voxbrowser/privacy_policy.html`: privacy policy (formerly the root index).
 - `/voxbrowser/terms.html`: terms of service.
 - `/voxbrowser/support.html`: app support.
@@ -30,6 +32,15 @@ Apple and Amazon intentionally have no links yet. Locate the `STORE LINK` commen
 ```
 
 Replace the example URL values with your direct product URLs. Update the paragraph above the buttons to reflect availability, and remove each completed `STORE LINK` comment. There is no JavaScript configuration or build to update.
+
+## Reddit Ad Landing Page & Pixel
+
+- **Ad destination URL**: `https://appm4ker.com/voxbrowser/get/`
+- **Reddit Pixel ID**: `a2_k8ibd64hhvm0` (installed in `<head>` on both `/voxbrowser/get/` and `/voxbrowser/`, firing `PageVisit` on load).
+- **Proxy conversion events** (fired via `/voxbrowser/store-tracking.js` on Google Play and App Store link clicks, alongside GA4 `store_link_click`):
+  - Standard event: `rdt('track', 'Lead')` (for Reddit Ads conversion optimization).
+  - Custom events: `rdt('track', 'Custom', { customEventName: 'google_play_click' })` and `rdt('track', 'Custom', { customEventName: 'app_store_click' })`.
+- Same-tab store clicks pause briefly (200 ms) before redirecting so tracking beacons dispatch reliably before unload. On mobile, the matching store button is moved first and emphasized while keeping both buttons visible.
 
 ## Preview
 

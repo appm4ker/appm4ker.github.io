@@ -16,3 +16,23 @@
 .voice-shots{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
 .voice-section .voice-shots img{max-width:100%;width:100%;height:auto}
 @media(max-width:760px){.library-panel{padding:36px 22px}.library-shots,.library-grid{grid-template-columns:1fr}.library-shots{gap:32px}.voice-section:has(.voice-shots){grid-template-columns:1fr;gap:40px}.voice-shots{gap:14px}.voice-section .voice-shots img{max-width:100%}}
+.ad-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.ad-brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;font-size:1.05rem;letter-spacing:-.02em;color:var(--text)}
+.ad-brand img{width:36px;height:36px;border-radius:10px}
+.ad-nav-link{color:var(--muted);font-size:.9rem;text-decoration:none;white-space:nowrap}
+.ad-nav-link:hover{color:var(--text)}
+.ad-hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:40px 0 48px}
+.ad-hero h1{font-size:clamp(2.35rem,5.2vw,4.1rem);margin-bottom:16px}
+.ad-hero h1 span{color:var(--accent)}
+.ad-hero p{max-width:540px;font-size:1.08rem}
+.ad-shot{max-width:280px;margin:auto;filter:drop-shadow(0 24px 32px #0006)}
+.ad-shot img{border-radius:20px;border:1px solid var(--line)}
+.ad-store-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 14px}
+.store-btn{min-height:52px;padding:13px 20px;gap:10px;font-size:1rem}
+.store-btn svg{flex:0 0 auto;width:20px;height:20px}
+.ad-meta{font-size:.88rem;color:var(--muted);margin-bottom:0}
+.ad-highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:36px 0 56px;border-top:1px solid var(--line)}
+.ad-card{padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:16px}
+.ad-card h2{font-size:1.1rem;letter-spacing:-.02em;margin-bottom:8px;color:var(--text)}
+.ad-card p{font-size:.95rem;margin-bottom:0}
+@media(max-width:760px){.ad-hero{grid-template-columns:1fr;padding:24px 0 36px;gap:28px}.ad-hero p{font-size:1rem}.ad-store-actions{flex-direction:column}.store-btn{width:100%;min-height:54px}.ad-shot{max-width:230px}.ad-highlights{grid-template-columns:1fr;padding:28px 0 40px;gap:14px}}
