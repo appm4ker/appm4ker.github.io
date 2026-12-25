@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "series": [
+    {
+      "id": "star-vein-spire",
+      "title": "Star-Vein Spire: The Ninth Meridian",
+      "genre": "Sci-Fi Cultivation",
+      "description": "Twelve thousand kilometers above the broken rings of Veridia, steel and spirit converge inside an orbital cultivation spire.",
+      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch2.jpg",
+      "chapters": [
+        {
+          "id": "star-vein-spire-ch2-v1",
+          "number": 2,
+          "title": "Star-Vein Spire \u2014 Chapter 2: The Vault of Woven Stars",
+          "shortTitle": "The Vault of Woven Stars",
+          "summary": "Inside the Star-Core Chamber, First Disciple Draxen forces a breach that wakes an ancient astral dragon.",
+          "sourceUrl": "https://appm4ker.com/stories/star-vein-spire/chapter-2.html",
+          "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch2.jpg",
+          "packageUrl": "https://appm4ker.com/stories/star-vein-spire/packs/chapter-2.ism.zip",
+          "packageSha256": "35c843936c3f29a8d6c34c886b3ae0aaef9338b45b53bda082fdb0c826058757",
+          "packageBytes": 2413653,
+          "durationSeconds": 363,
+          "passageCount": 66,
+          "sfxCount": 9,
+          "hasAmbienceMusic": true,
+          "youtubeUrl": "https://youtu.be/vdRjWecdtG0"
+        }
+      ]
+    }
+  ]
+}
