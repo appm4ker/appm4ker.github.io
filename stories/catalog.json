@@ -6,7 +6,7 @@
       "title": "Star-Vein Spire: The Ninth Meridian",
       "genre": "Sci-Fi Cultivation",
       "description": "Twelve thousand kilometers above the broken rings of Veridia, steel and spirit converge inside an orbital cultivation spire.",
-      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch2.jpg",
+      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch3.jpg",
       "chapters": [
         {
           "id": "star-vein-spire-ch2-v1",
@@ -24,6 +24,23 @@
           "sfxCount": 9,
           "hasAmbienceMusic": true,
           "youtubeUrl": "https://youtu.be/vdRjWecdtG0"
+        },
+        {
+          "id": "star-vein-spire-ch3-v1",
+          "number": 3,
+          "title": "Star-Vein Spire \u2014 Chapter 3: The Oath of the Shattered Rings",
+          "shortTitle": "The Oath of the Shattered Rings",
+          "summary": "A Chromium Fang dreadnought answers Draxen's beacon, forcing Lin Kai to swear the Astral Oath with Sovereign Veridion.",
+          "sourceUrl": "https://appm4ker.com/stories/star-vein-spire/chapter-3.html",
+          "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch3.jpg",
+          "packageUrl": "https://appm4ker.com/stories/star-vein-spire/packs/chapter-3.ism.zip",
+          "packageSha256": "21802378fe59d156b2f0e891b261b4a1175f441aaad8821827f8f5dcdb593499",
+          "packageBytes": 2740412,
+          "durationSeconds": 402,
+          "passageCount": 62,
+          "sfxCount": 11,
+          "hasAmbienceMusic": true,
+          "youtubeUrl": "https://youtu.be/0J0BbeUsQY8"
         }
       ]
     }
