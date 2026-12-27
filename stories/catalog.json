@@ -6,7 +6,7 @@
       "title": "Star-Vein Spire: The Ninth Meridian",
       "genre": "Sci-Fi Cultivation",
       "description": "Twelve thousand kilometers above the broken rings of Veridia, steel and spirit converge inside an orbital cultivation spire.",
-      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch3.jpg",
+      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch4.jpg",
       "chapters": [
         {
           "id": "star-vein-spire-ch2-v1",
@@ -41,6 +41,23 @@
           "sfxCount": 11,
           "hasAmbienceMusic": true,
           "youtubeUrl": "https://youtu.be/0J0BbeUsQY8"
+        },
+        {
+          "id": "star-vein-spire-ch4-v1",
+          "number": 4,
+          "title": "Star-Vein Spire \u2014 Chapter 4: The Iron Maw's Snare",
+          "shortTitle": "The Iron Maw's Snare",
+          "summary": "Six escorts herd Veridion into High Admiral Khorvus's trap as a golden-white Seraphic Void-Lance awakens.",
+          "sourceUrl": "https://appm4ker.com/stories/star-vein-spire/chapter-4.html",
+          "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch4.jpg",
+          "packageUrl": "https://appm4ker.com/stories/star-vein-spire/packs/chapter-4.ism.zip",
+          "packageSha256": "2af9d2f858b0bf55f9f3aa6e912fb8a249ad743088148357c982fbcb65cf6c04",
+          "packageBytes": 2380671,
+          "durationSeconds": 395,
+          "passageCount": 36,
+          "sfxCount": 10,
+          "hasAmbienceMusic": true,
+          "youtubeUrl": "https://youtu.be/mmpNuDwPSzU"
         }
       ]
     }
