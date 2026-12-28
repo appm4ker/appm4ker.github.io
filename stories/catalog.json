@@ -6,7 +6,7 @@
       "title": "Star-Vein Spire: The Ninth Meridian",
       "genre": "Sci-Fi Cultivation",
       "description": "Twelve thousand kilometers above the broken rings of Veridia, steel and spirit converge inside an orbital cultivation spire.",
-      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch4.jpg",
+      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch5.jpg",
       "chapters": [
         {
           "id": "star-vein-spire-ch2-v1",
@@ -58,6 +58,23 @@
           "sfxCount": 10,
           "hasAmbienceMusic": true,
           "youtubeUrl": "https://youtu.be/mmpNuDwPSzU"
+        },
+        {
+          "id": "star-vein-spire-ch5-v1",
+          "number": 5,
+          "title": "Star-Vein Spire \u2014 Chapter 5: Ashes of the Ninth Meridian",
+          "shortTitle": "Ashes of the Ninth Meridian",
+          "summary": "Lin Kai pulls the Choir-grade Void-Lance inward to save the Spire, dies in orbit, and wakes through Veridion's Chrono-Seed on Earth in October 2026.",
+          "sourceUrl": "https://appm4ker.com/stories/star-vein-spire/chapter-5.html",
+          "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch5.jpg",
+          "packageUrl": "https://appm4ker.com/stories/star-vein-spire/packs/chapter-5.ism.zip",
+          "packageSha256": "bd3867026f34f598c7452e3ec748c161bd9c84e320555e2d6177aee89ac23330",
+          "packageBytes": 2175566,
+          "durationSeconds": 363,
+          "passageCount": 36,
+          "sfxCount": 10,
+          "hasAmbienceMusic": true,
+          "youtubeUrl": "https://youtu.be/Hs5yfI1FK2I"
         }
       ]
     }
