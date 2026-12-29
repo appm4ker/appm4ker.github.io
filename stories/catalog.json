@@ -6,7 +6,7 @@
       "title": "Star-Vein Spire: The Ninth Meridian",
       "genre": "Sci-Fi Cultivation",
       "description": "Twelve thousand kilometers above the broken rings of Veridia, steel and spirit converge inside an orbital cultivation spire.",
-      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch5.jpg",
+      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch6.jpg",
       "chapters": [
         {
           "id": "star-vein-spire-ch2-v1",
@@ -75,6 +75,23 @@
           "sfxCount": 10,
           "hasAmbienceMusic": true,
           "youtubeUrl": "https://youtu.be/Hs5yfI1FK2I"
+        },
+        {
+          "id": "star-vein-spire-ch6-v1",
+          "number": 6,
+          "title": "Star-Vein Spire \u2014 Chapter 6: Three Days Missing",
+          "shortTitle": "Three Days Missing",
+          "summary": "Act 1 begins in rainy Alder Hall as Marcus Chen bursts in, Kai's 2026 life floods back, and his cracked jade pendant flickers with Veridian indigo starlight.",
+          "sourceUrl": "https://appm4ker.com/stories/star-vein-spire/chapter-6.html",
+          "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch6.jpg",
+          "packageUrl": "https://appm4ker.com/stories/star-vein-spire/packs/chapter-6.ism.zip",
+          "packageSha256": "80e47175185ce9115b420e9c0cd643c69a9c95cbfa832d57530c1bcb7a464a28",
+          "packageBytes": 2156013,
+          "durationSeconds": 361,
+          "passageCount": 36,
+          "sfxCount": 9,
+          "hasAmbienceMusic": true,
+          "youtubeUrl": "https://youtu.be/jb0TuWzitJc"
         }
       ]
     }
