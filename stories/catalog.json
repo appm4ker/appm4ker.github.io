@@ -6,7 +6,7 @@
       "title": "Star-Vein Spire: The Ninth Meridian",
       "genre": "Sci-Fi Cultivation",
       "description": "Twelve thousand kilometers above the broken rings of Veridia, steel and spirit converge inside an orbital cultivation spire.",
-      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch6.jpg",
+      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch7.jpg",
       "chapters": [
         {
           "id": "star-vein-spire-ch2-v1",
@@ -92,6 +92,22 @@
           "sfxCount": 9,
           "hasAmbienceMusic": true,
           "youtubeUrl": "https://youtu.be/TuEcn4GOCwQ"
+        },
+        {
+          "id": "star-vein-spire-ch7-v1",
+          "number": 7,
+          "title": "Star-Vein Spire \u2014 Chapter 7: The Impossible Exam",
+          "shortTitle": "The Impossible Exam",
+          "summary": "Lin Kai rushes into Benson 204 as Meridian Lattice Sight awakens over Professor Halvorsen's decade-old unsolvable midterm bonus, and Spire muscle memory shuts down Trevor Vance's ambush.",
+          "sourceUrl": "https://appm4ker.com/stories/star-vein-spire/chapter-7.html",
+          "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch7.jpg",
+          "packageUrl": "https://appm4ker.com/stories/star-vein-spire/packs/chapter-7.ism.zip",
+          "packageSha256": "62861183670036ac6bbff1d4b697fc880db89bc399bc5cea2ea3db5501995b44",
+          "packageBytes": 2190887,
+          "durationSeconds": 364,
+          "passageCount": 37,
+          "sfxCount": 9,
+          "hasAmbienceMusic": true
         }
       ]
     }
