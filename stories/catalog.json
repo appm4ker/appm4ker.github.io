@@ -6,7 +6,7 @@
       "title": "Star-Vein Spire: The Ninth Meridian",
       "genre": "Sci-Fi Cultivation",
       "description": "Twelve thousand kilometers above the broken rings of Veridia, steel and spirit converge inside an orbital cultivation spire.",
-      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch7.jpg",
+      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch8.jpg",
       "chapters": [
         {
           "id": "star-vein-spire-ch2-v1",
@@ -109,6 +109,23 @@
           "sfxCount": 9,
           "hasAmbienceMusic": true,
           "youtubeUrl": "https://youtu.be/XD9Jc2NN--8"
+        },
+        {
+          "id": "star-vein-spire-ch8-v1",
+          "number": 8,
+          "title": "Star-Vein Spire \u2014 Chapter 8: The Noise Floor",
+          "shortTitle": "The Noise Floor",
+          "summary": "Lin Kai re-derives the impossible residual noise term on Professor Halvorsen's chalkboard as Elena Morales bursts in with matching cryo-cavity logs\u2014and the Vance Pavilion bell reveals a 300% daily spike.",
+          "sourceUrl": "https://appm4ker.com/stories/star-vein-spire/chapter-8.html",
+          "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch8.jpg",
+          "packageUrl": "https://appm4ker.com/stories/star-vein-spire/packs/chapter-8.ism.zip",
+          "packageSha256": "f85329180f3dc6d3b2f7e7abe967de504b63b4e61ebedefea3034fdac92f0eed",
+          "packageBytes": 1968944,
+          "durationSeconds": 329,
+          "passageCount": 37,
+          "sfxCount": 7,
+          "hasAmbienceMusic": true,
+          "youtubeUrl": "https://youtu.be/f_asZ5-tlns"
         }
       ]
     }
