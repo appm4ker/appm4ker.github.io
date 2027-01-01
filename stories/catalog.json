@@ -6,7 +6,7 @@
       "title": "Star-Vein Spire: The Ninth Meridian",
       "genre": "Sci-Fi Cultivation",
       "description": "Twelve thousand kilometers above the broken rings of Veridia, steel and spirit converge inside an orbital cultivation spire.",
-      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch8.jpg",
+      "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch9.jpg",
       "chapters": [
         {
           "id": "star-vein-spire-ch2-v1",
@@ -126,6 +126,23 @@
           "sfxCount": 7,
           "hasAmbienceMusic": true,
           "youtubeUrl": "https://youtu.be/f_asZ5-tlns"
+        },
+        {
+          "id": "star-vein-spire-ch9-v1",
+          "number": 9,
+          "title": "Star-Vein Spire \u2014 Chapter 9: No Longer a Footnote",
+          "shortTitle": "No Longer a Footnote",
+          "summary": "At Grindhouse Caf\u00e9, Chloe Park asks to talk as campus buzzes over Lin Kai's midterm\u2014and after Kai closes the door politely, Trevor Vance phones his father's security chief and two black sedans marked with gold hexagons roll onto campus.",
+          "sourceUrl": "https://appm4ker.com/stories/star-vein-spire/chapter-9.html",
+          "coverUrl": "https://appm4ker.com/stories/assets/star-vein-spire-ch9.jpg",
+          "packageUrl": "https://appm4ker.com/stories/star-vein-spire/packs/chapter-9.ism.zip",
+          "packageSha256": "a7020adb8ac53446ee4fa0a4bd61dd4ec0f27ad9b4fe3f68c19e2f9e80037d29",
+          "packageBytes": 1919169,
+          "durationSeconds": 318,
+          "passageCount": 34,
+          "sfxCount": 7,
+          "hasAmbienceMusic": true,
+          "youtubeUrl": "https://youtu.be/hzNORCmI-dI"
         }
       ]
     }
